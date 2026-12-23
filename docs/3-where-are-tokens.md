@@ -23,7 +23,7 @@ In TDM Studio, you have a $5 per day spend limit for GPT LLMs, and up to three o
 
 ## 1.	Analyze dataset on Workbench
 
-<img src="{{ '/assets/images/proquest-token-literacy-workbench.png' | relative_url }}" alt="Workbench interface with a red box around the prompt box" style="width:800px;"/>
+<img src="{{ '/assets/images/TDMStudio_GPT_Analyze.png' | relative_url }}" alt="Workbench interface with a red box around the prompt" style="width:800px;"/>
 
  The Analyze Dataset functionality uses a preconfigured **set model** (gpt-4o-mini) with set parameters. It runs the user prompt for each document in your dataset. The token expenditure scales with the number of documents in your dataset and can be **very expensive**. Additionally, this functionality has **NO TOKEN TRANSPARENCY:** the tokens you use currently are not shown, and you can't know when you are reaching your token limit.
 

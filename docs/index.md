@@ -18,7 +18,9 @@ has_children: true
 has_toc: false
 nav_order: 0
 ---
-# ProQuest TDM Studio Guide - Token Literacy
+# ProQuest TDM Studio Guide - Token Literacy  
+
+For an introduction to ProQuest TDM Studio visit this [guide](https://mdlutoronto.github.io/proquest-tdm-studio/).
 ## About this guide
 Large Language Models (LLMs) are one of several tools available for text analysis in TDM Studio, specifically Chat-GPT models, or open weight models you can bring to the platform. LLMs can be used for information extraction, summarization, classification, and comparative analysis. This guide provides practical tips to help you get started with LLMs in TDM Studio, including how to select the appropriate tool and how to manage token usage. Because LLMs process text as tokens rather than words, understanding what tokens are and how they are used is important for estimating costs and working effectively with LLMs in this platform. There are two ways to use an LLM in TDM Studio. One is GPT access inside Workbench notebooks. The other is the Analytics Assistant. Both are counted in your token budget. A more detailed explanation can be found in the **"Where are the tokens used in TDM?"** portion of the guide.
 

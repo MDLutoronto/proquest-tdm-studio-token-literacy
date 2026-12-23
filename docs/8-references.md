@@ -20,7 +20,7 @@ nav_order: 8
 # References
 <a id="ref-1"></a> [<a href="https://mdlutoronto.github.io/proquest-tdm-studio-token-literacy/2-token#citation-1">1</a>] [https://learn.microsoft.com/en-us/dotnet/ai/conceptual/understanding-tokens](https://learn.microsoft.com/en-us/dotnet/ai/conceptual/understanding-tokens)  
 <a id="ref-2"></a> [<a href="https://mdlutoronto.github.io/proquest-tdm-studio-token-literacy/2-token#citation-2">2</a>] [https://iternal.ai/token-usage-guide](https://iternal.ai/token-usage-guide)  
-<a id="ref-3"></a> [<a href="https://mdlutoronto.github.io/proquest-tdm-studio-token-literacy/2-token#citation-3">3</a>] [Token optimization: Backbone of effective prompt engineering](https://developer.ibm.com/articles/awb-token-optimization-backbone-of-effective-prompt-engineering/)  
+<a id="ref-3"></a> [<a href="https://mdlutoronto.github.io/proquest-tdm-studio-token-literacy/5-reduce-token-usage#citation-3">3</a>] [Token optimization: Backbone of effective prompt engineering](https://developer.ibm.com/articles/awb-token-optimization-backbone-of-effective-prompt-engineering/)  
 
 
 
